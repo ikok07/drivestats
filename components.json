@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mrzachnugent/react-native-reusables/main/packages/cli/schema.json",
+  "version": "1.0.0",
+  "stylingLibrary": "nativewind",
+  "tsx": true,
+  "dirs": {
+    "components": "./components"
+  }
+}
